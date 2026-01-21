@@ -7,3 +7,4 @@ Author: Ananth
 3) Chat screen code
 4) Settings code
 5) Profile page code
+6) Hiding last seen code
