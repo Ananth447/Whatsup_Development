@@ -1,0 +1,9 @@
+WHATSUP CODE
+
+Author: Ananth
+
+1) Status Code
+2) Last seen code
+3) Chat screen code
+4) Settings code
+5) Profile page code
