@@ -8,3 +8,6 @@ Author: Ananth
 4) Settings code
 5) Profile page code
 6) Hiding last seen code
+7) Adding audio call feature
+8) Adding video call feature
+
